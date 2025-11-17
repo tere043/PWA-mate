@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Fracciones Algebraicas — Teoría</title>
+  <link rel="stylesheet" href="estilos.css">
+    <script>
+    window.MathJax = {
+        tex: { inlineMath: [['\\(','\\)'], ['$', '$']] },
+        svg: { fontCache: 'global' }
+    };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <h1>Fracciones algebraicas</h1>
+      <p class="subtitle">Multiplicación y división — Explicación sencilla</p>
+    </header>
+
+    <main class="content">
+      <section class="card">
+        <h2>¿Qué es una fracción algebraica?</h2>
+        <p>Una <strong>fracción algebraica</strong> es una fracción cuyo numerador y/o denominador son expresiones algebraicas (contienen variables, números o ambos). Ejemplo: <em>\(\frac{3x^2}{6x}\)</em>.</p>
+      </section>
+
+      <section class="card">
+        <h2>Multiplicación de fracciones algebraicas</h2>
+        <p><strong>Regla:</strong> Multiplica numeradores entre sí y denominadores entre sí. Luego simplifica.</p>
+        <p><strong>Paso a paso (ejemplo):</strong></p>
+        <ol>
+          <li>Toma la fracción: <em>\(\frac{2x}{3}\) \(\cdot\) \(\frac{9x^2}{4x}\).</em></li>
+          <li>Multiplica numeradores: <em>2x \(\cdot\) 9x<sup>2</sup> = 18x<sup>3</sup></em>.</li>
+          <li>Multiplica denominadores: <em>3 \(\cdot\) 4x = 12x</em>.</li>
+          <li>Simplifica: <em>\(\frac{18x^3}{12x} = \frac{18}{12} x^{3-1} = \frac{3}{2} x^2\).</em></li>
+        </ol>
+        <p>La simplificación aprovecha <em>factorización</em> básica (dividir coeficientes y restar exponentes cuando hay la misma base).</p>
+      </section>
+
+      <section class="card">
+        <h2>División de fracciones algebraicas</h2>
+        <p><strong>Regla:</strong> Para dividir por una fracción, multiplica por su inversa (darle la vuelta).</p>
+        <p><strong>Paso a paso (ejemplo):</strong></p>
+        <ol>
+          <li>Toma la fracción: <em>\(\frac{6x^2}{5x} \div \frac{3x}{10}\).</em></li>
+          <li>Invierte la segunda: <em>\(\frac{6x^2}{5x} \cdot \frac{10}{3x}\).</em></li>
+          <li>Multiplica numeradores y denominadores: <em>\(\frac{60x^2}{15x^2}\).</em></li>
+          <li>Simplifica: <em>\(\frac{60}{15} = 4\) y los exponentes de x se cancelan, resultado = 4.</em></li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>Errores comunes (nivel básico)</h2>
+        <ul>
+          <li>No invertir la fracción en una división.</li>
+          <li>No simplificar antes de multiplicar (a veces es más fácil cancelar factores comunes primero).</li>
+          <li>Olvidar restar exponentes al simplificar productos de la misma base.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>¿Listo para practicar?</h2>
+        <p>Cuando quieras practicar con preguntas de opción múltiple, haz clic en el botón:</p>
+        <p class="actions"><a class="btn" href="practica.html">Ir a práctica — opción múltiple</a></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Creado como ejemplo educativo — estilo cuaderno rayado.</p>
+    </footer>
+  </div>
+</body>
+</html>

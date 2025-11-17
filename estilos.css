@@ -1,0 +1,50 @@
+/* Estilo tipo cuaderno rayado - sencillo */
+:root{
+  --paper:#fffef6;
+  --line:#e6f0ff;
+  --accent:#0b5ed7; /* azul libro */
+  --red:#d43f3a;
+  --text:#222;
+  --card:#ffffff;
+}
+
+html,body{height:100%;margin:0;font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;background:var(--paper);color:var(--text)}
+
+/* líneas del cuaderno: usando background stripes */
+.page{
+  min-height:100%;
+  background-image: linear-gradient(to bottom, transparent 0px, transparent 22px, var(--line) 22px, var(--line) 23px);
+  padding:24px;
+  box-sizing:border-box;
+}
+
+.header{max-width:800px;margin:0 auto 18px;}
+.header h1{font-family: 'Georgia', serif;font-size:34px;margin:6px 0;color:var(--accent);}
+.header .subtitle{color:#444;margin-top:2px}
+
+.content{max-width:800px;margin:0 auto;}
+.card{background:var(--card);border-radius:8px;padding:16px;margin-bottom:14px;box-shadow:0 1px 0 rgba(0,0,0,0.05)}
+
+h2{color:var(--accent);margin-top:0}
+
+.btn{background:var(--accent);color:#fff;padding:8px 14px;border-radius:6px;text-decoration:none;border:none;cursor:pointer;display:inline-block}
+.btn.link{background:transparent;color:var(--accent);border:1px solid transparent}
+
+.actions{text-align:center}
+
+.quiz-card{padding-bottom:20px}
+.progreso{font-size:14px;color:#555;margin-bottom:10px}
+.opciones{display:flex;flex-direction:column;gap:8px}
+.opcionBtn{padding:10px;border-radius:6px;border:1px solid #ddd;background:#fafafa;text-align:left;cursor:pointer}
+.opcionBtn:hover{background:#f0f8ff}
+.opcionBtn.disabled{opacity:0.6;cursor:default}
+.feedback{margin-top:12px;font-weight:600}
+.feedback.correct{color:green}
+.feedback.wrong{color:var(--red)}
+
+.footer{text-align:center;color:#666;font-size:14px;margin-top:18px}
+
+/* Resultado */
+#resultadoCard{max-width:600px;margin:10px auto}
+
+@media (max-width:600px){.header h1{font-size:26px;padding:0 8px}.content{padding:0 12px}}

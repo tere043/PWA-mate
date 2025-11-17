@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Práctica — Fracciones Algebraicas</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#ffffff">
+
+    <script>
+    window.MathJax = {
+        tex: { inlineMath: [['\\(','\\)'], ['$', '$']] },
+        svg: { fontCache: 'global' }
+    };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <h1>Práctica: opción múltiple</h1>
+      <p class="subtitle">Multiplicación y división de fracciones algebraicas — nivel fácil</p>
+    </header>
+
+    <main class="content">
+      <section class="card quiz-card">
+        <div id="progreso" class="progreso">Pregunta <span id="idx">1</span> / <span id="total">1</span></div>
+
+        <h2 id="pregunta">Cargando pregunta...</h2>
+
+        <div id="opciones" class="opciones"></div>
+
+        <div class="controls">
+          <button id="btnSiguiente" class="btn" disabled>Siguiente</button>
+          <button id="btnReiniciar" class="btn link">Reiniciar</button>
+        </div>
+
+        <div id="feedback" class="feedback"></div>
+      </section>
+
+      <section class="card" id="resultadoCard" style="display:none;">
+        <h2>Resultado</h2>
+        <p id="resultadoTexto"></p>
+        <p><a class="btn" href="index.html">Volver a teoría</a> <button id="btnVolver" class="btn">Volver a practicar</button></p>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <p>Practica lo aprendido — estilo cuaderno.</p>
+    </footer>
+  </div>
+  <script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("service-worker.js");
+}
+</script>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
+
